@@ -28,6 +28,7 @@ Backend:PHP 8.2
 
 Структура проекта:
 diplom/
+
 ├── main.php # Главная страница
 ├── portfolio.php # Страница портфолио
 ├── services.php # Страница услуг
@@ -44,6 +45,23 @@ diplom/
 ├── img/ # Статические изображения
 ├── uploads/ # Загружeнные paбοты пοpтфοлио
 └── php/ # Вспомогательные PHP-скрипты
+
+Интерфейс
+
+<img src="assets/screenshot%20-%20main.png" alt="Главная страница" width="800">
+*Главная страница с каталогом работ и фильтрацией*
+
+<img src="assets/screenshot%20-%20portfolio.png" alt="Портфолио" width="800">
+*Портфолио дизайнера с фильтрацией по стилям*
+
+<img src="assets/screenshot%20-%20chat.png" alt="Чат" width="800">
+*AJAX-чат клиента с дизайнером в реальном времени*
+
+<img src="assets/screenshot%20-%20designer.png" alt="Кабинет дизайнера" width="800">
+*Личный кабинет дизайнера*
+
+<img src="assets/screenshot%20-%20portfolio-admin.png" alt="Админка портфолио" width="800">
+*Панель управления портфолио: добавление и редактирование работ*
 
 
 ⚙️ Инструкция по запуску
