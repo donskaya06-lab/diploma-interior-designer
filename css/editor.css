@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Playfair+Display&display=swap');
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #cecece;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #262e36;
+}
+
+header {
+    background-color: #6c6d7489;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    z-index: 1000;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: #262e36;
+}
+
+.logo img {
+    max-height: 50px;
+    margin-right: 10px;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    color: #262e36;
+    font-size: 18px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #262e36c7;
+    margin: 0 8px;
+    font-weight: 600;
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    color: #090f15;
+    font-weight: bold;
+    border-radius: 50px;
+    box-shadow: 0 0 5px #6c6d74, 0 0 15px #6c6d74;
+}
+
+#editorCanvas {
+    display: block;
+    background-color: white;
+    border: 2px solid #3e3e3f59;
+    background-color: #ebe8e8c5;
+}
+
+.icon {
+    font-size: 24px;
+    vertical-align: middle;
+    padding-right: 5px;
+}

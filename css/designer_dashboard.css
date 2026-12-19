@@ -1,0 +1,435 @@
+  :root {
+      --primary-dark: #262e36;
+      --primary-accent: #6c6d74;
+      --bg-color: #cecece;
+      --white: #ffffff;
+      --success: #00b894;
+      --danger: #ff7675;
+      --warning: #fdcb6e;
+  }
+
+  * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+  }
+
+  body {
+      font-family: "Roboto", "Playfair Display", serif;
+      background: var(--bg-color);
+      color: var(--primary-dark);
+      line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  .logo,
+  .dash-title {
+      font-family: "Playfair Display", serif;
+  }
+
+  /* HEADER */
+  header {
+      background: rgba(108, 109, 116, 0.54);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--primary-accent);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(10px);
+  }
+
+  .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: var(--primary-dark);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+  }
+
+  .logo img {
+      max-height: 40px;
+  }
+
+  .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+  }
+
+  .nav-links a {
+      text-decoration: none;
+      color: var(--primary-dark);
+      font-weight: 600;
+      transition: 0.3s;
+      padding: 5px 10px;
+      border-radius: 5px;
+  }
+
+  .nav-links a:hover {
+      background: rgba(38, 46, 54, 0.1);
+  }
+
+  .btn-logout {
+      background: var(--danger);
+      color: white !important;
+      padding: 8px 15px;
+      border-radius: 5px;
+  }
+
+  .btn-logout:hover {
+      background: #d63031 !important;
+  }
+
+  /* CONTAINER */
+  .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+  }
+
+  .page-title {
+      font-size: 32px;
+      margin-bottom: 30px;
+      color: var(--primary-dark);
+      border-bottom: 2px solid var(--primary-accent);
+      padding-bottom: 15px;
+  }
+
+  /* ERROR ALERT */
+  .error-alert {
+      background: var(--danger);
+      color: white;
+      padding: 15px 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      text-align: center;
+  }
+
+  /* DASHBOARD CARDS */
+  .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-bottom: 40px;
+  }
+
+  .dash-card {
+      background: var(--primary-dark);
+      color: var(--white);
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-decoration: none;
+      display: block;
+  }
+
+  .dash-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  }
+
+  .dash-icon {
+      font-size: 40px;
+      margin-bottom: 15px;
+      color: var(--primary-accent);
+  }
+
+  .dash-title {
+      font-size: 22px;
+      margin-bottom: 10px;
+      font-weight: bold;
+      color: var(--white);
+  }
+
+  .dash-count {
+      font-size: 48px;
+      font-weight: bold;
+      color: var(--success);
+      margin-bottom: 5px;
+  }
+
+  .dash-desc {
+      font-size: 14px;
+      opacity: 0.9;
+  }
+
+  /* REQUESTS LIST */
+  .section-title {
+      font-size: 28px;
+      margin-bottom: 25px;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+  }
+
+  .request-item {
+      background: var(--white);
+      padding: 25px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      border-left: 5px solid var(--primary-accent);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .request-item:hover {
+      transform: translateX(5px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .request-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 15px;
+  }
+
+  .client-info strong {
+      display: block;
+      font-size: 20px;
+      margin-bottom: 5px;
+      color: var(--primary-dark);
+  }
+
+  .req-date {
+      font-size: 13px;
+      color: #777;
+  }
+
+  .req-msg {
+      background: #f9f9f9;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 15px 0;
+      font-size: 15px;
+      line-height: 1.6;
+  }
+
+  .contact-info {
+      font-size: 14px;
+      color: #555;
+      margin-top: 10px;
+  }
+
+  .contact-info i {
+      margin-right: 5px;
+      color: var(--primary-accent);
+  }
+
+  .status-badge {
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+      text-transform: uppercase;
+      display: inline-block;
+      white-space: nowrap;
+  }
+
+  .status-new {
+      background: var(--warning);
+      color: #2d3436;
+  }
+
+  .status-accepted {
+      background: var(--success);
+      color: white;
+  }
+
+  .status-rejected {
+      background: var(--danger);
+      color: white;
+  }
+
+  .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 150px;
+  }
+
+  .actions form {
+      margin: 0;
+  }
+
+  .btn-action {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      color: white;
+      transition: all 0.2s;
+      width: 100%;
+      font-size: 14px;
+  }
+
+  .btn-action:hover {
+      opacity: 0.9;
+      transform: scale(1.02);
+  }
+
+  .btn-accept {
+      background: var(--success);
+  }
+
+  .btn-reject {
+      background: var(--danger);
+  }
+
+  .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: #777;
+      font-size: 18px;
+  }
+
+  .empty-state i {
+      font-size: 64px;
+      margin-bottom: 20px;
+      opacity: 0.3;
+  }
+
+  /* MOBILE RESPONSIVE */
+  @media (max-width: 768px) {
+      header {
+          padding: 12px 15px;
+          flex-direction: column;
+          gap: 15px;
+      }
+
+      .logo {
+          font-size: 20px;
+      }
+
+      .logo img {
+          max-height: 35px;
+      }
+
+      .nav-links {
+          width: 100%;
+          justify-content: center;
+      }
+
+      .nav-links a {
+          font-size: 14px;
+          padding: 6px 12px;
+      }
+
+      .container {
+          padding: 20px 15px;
+      }
+
+      .page-title {
+          font-size: 24px;
+          margin-bottom: 20px;
+      }
+
+      .dashboard-grid {
+          grid-template-columns: 1fr;
+          gap: 20px;
+      }
+
+      .dash-card {
+          padding: 25px;
+      }
+
+      .dash-icon {
+          font-size: 35px;
+      }
+
+      .dash-title {
+          font-size: 20px;
+      }
+
+      .dash-count {
+          font-size: 40px;
+      }
+
+      .section-title {
+          font-size: 22px;
+      }
+
+      .request-item {
+          padding: 20px 15px;
+      }
+
+      .request-header {
+          flex-direction: column;
+      }
+
+      .client-info strong {
+          font-size: 18px;
+      }
+
+      .actions {
+          width: 100%;
+          flex-direction: row;
+          margin-top: 15px;
+      }
+
+      .btn-action {
+          flex: 1;
+          padding: 12px;
+      }
+
+      .status-badge {
+          align-self: flex-start;
+      }
+  }
+
+  @media (max-width: 480px) {
+      .logo {
+          font-size: 18px;
+      }
+
+      .nav-links a {
+          font-size: 13px;
+          padding: 5px 10px;
+      }
+
+      .page-title {
+          font-size: 20px;
+      }
+
+      .dash-card {
+          padding: 20px 15px;
+      }
+
+      .dash-count {
+          font-size: 36px;
+      }
+
+      .request-item {
+          padding: 15px 12px;
+      }
+
+      .client-info strong {
+          font-size: 16px;
+      }
+
+      .req-msg {
+          padding: 12px;
+          font-size: 14px;
+      }
+
+      .actions {
+          flex-direction: column;
+      }
+
+      .btn-action {
+          width: 100%;
+      }
+  }
